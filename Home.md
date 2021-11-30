@@ -21,7 +21,7 @@ Esperamos humildemente que essa Lib possa ajudá-lo a trilhar o caminho
 de trazer o mundo de documentos a serem assinados para um mundo digital
 muito mais limpo, prático e estável!
 
-URL da Autentique: https://autentique.com.br
+URL da Autentique: https://autentique.com.br<br>
 Documentação da Autentique: https://docs.autentique.com.br/api/sobre-o-graphql
 
 ## en-US
@@ -42,5 +42,5 @@ Since Sysborg's customer is a franchise with many stores and very large document
 We humbly hope that this Lib can help you walk the path to bring the world of documents to be
 signed into a digital world much cleaner, pratical and stable!
 
-Autentique's URL: https://autentique.com.br
+Autentique's URL: https://autentique.com.br<br>
 Autentique's Documentation: https://docs.autentique.com.br/api/sobre-o-graphql
